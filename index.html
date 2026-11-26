@@ -4,9 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Andrey Quesada | Software &amp; AI Engineer</title>
-  <meta name="description" content="Software and AI engineer at Intel and co-founder of Everna. Agent-first engineering, data platforms and full-stack systems.">
+  <meta name="description" content="Software and AI engineer at Intel and co-founder of Everna. I turn manual operations into complete systems: data, engines, interfaces and AI agents.">
   <meta property="og:title" content="Andrey Quesada | Software &amp; AI Engineer">
-  <meta property="og:description" content="Agent-first engineering, data platforms and full-stack systems.">
+  <meta property="og:description" content="I turn manual operations into complete systems: data, engines, interfaces and AI agents.">
+  <link rel="alternate" hreflang="en" href="https://andreyques41.github.io/">
+  <link rel="alternate" hreflang="es" href="https://andreyques41.github.io/es/">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -15,11 +17,12 @@
       <span class="logo">AQ</span>
       <nav>
         <a href="#everna">Everna</a>
-        <a href="#ai">AI engineering</a>
         <a href="#intel">Intel</a>
+        <a href="#ai">How I build with AI</a>
         <a href="#earlier">Earlier work</a>
         <a href="#contact">Contact</a>
       </nav>
+      <a class="lang" href="es/" hreflang="es" lang="es">ES</a>
     </div>
   </header>
 
@@ -27,7 +30,7 @@
     <section class="hero wrap">
       <p class="eyebrow">Software &amp; AI Engineer</p>
       <h1>Andrey Quesada</h1>
-      <p class="lead">I build data platforms and full-stack systems with agent-first workflows: 8 years at Intel, co-founder of Everna, and the go-to person for software and AI in a ~40-person organization.</p>
+      <p class="lead">I take operations that run on spreadsheets, manual steps and scattered know-how and turn them into one working system: the data, the engine, the interfaces and the AI agents that keep it running. 8 years at Intel, co-founder of Everna, and an electrical and electronics engineer by training.</p>
       <p class="actions">
         <a class="btn primary" href="#everna">See the Everna system</a>
         <a class="btn" href="https://github.com/andreyques41">GitHub</a>
@@ -36,51 +39,52 @@
     </section>
 
     <section id="everna" class="wrap">
-      <h2>Everna: a complete business system</h2>
-      <p>Everna is a solar-installation company in Costa Rica that I co-founded. I designed and built its software platform end to end: quoting and design engine, public site, management panel, client portal and a drone-based measurement pipeline.</p>
+      <h2>Everna: the whole operation on one platform</h2>
+      <p>Solar design, electrical plans, quotes and client follow-up usually live in spreadsheets, CAD files and chat threads. Everna, the solar and electrical engineering company I co-founded in Costa Rica, runs them on one platform that I designed and built end to end. <em>Eternal energy.</em></p>
       <div class="stats">
         <div><strong>~175k</strong><span>lines of Python, TypeScript and SQL</span></div>
-        <div><strong>5,000+</strong><span>automated tests</span></div>
+        <div><strong>6</strong><span>business areas with their own AI agents</span></div>
         <div><strong>174</strong><span>API route handlers</span></div>
-        <div><strong>36</strong><span>tables, 101 migrations, row-level security</span></div>
+        <div><strong>36</strong><span>tables with row-level security</span></div>
       </div>
       <ul class="points">
-        <li><strong>Deterministic design engine.</strong> Demand, sizing, losses, tariffs and pricing in staged, traceable steps; outputs client PDFs, DXF drawings and calculation memos.</li>
-        <li><strong>Full-stack platform.</strong> Next.js 16, FastAPI, Supabase (Postgres, Auth, Storage), Docker, Vercel and Railway.</li>
-        <li><strong>Geoprocessing.</strong> Drone mission planning, photogrammetry, roof extraction with OpenCV and shapely, 3D views with react-three-fiber.</li>
-        <li><strong>Engineering controls.</strong> Test-gated pull requests, tiered verification, secret scanning and audited migrations.</li>
+        <li><strong>Design engine.</strong> Deterministic PV and electrical design (NEC, NFPA): demand, sizing, losses, tariffs and pricing in traceable steps, with AutoCAD-compatible DXF/PDF plan sets and calculation memos.</li>
+        <li><strong>From site to 3D.</strong> Drone capture, photogrammetry and roof extraction feed a 3D model and a professional render of each project.</li>
+        <li><strong>Operations.</strong> Portals for the team and the client, plus automated marketing, sales, client messaging, supply and monitoring.</li>
+        <li><strong>AI operations layer.</strong> Agents for quoting, electrical design, finance, marketing, sales and client contact run in parallel and share memory across the repository, the database and Drive; the team works with them from Slack.</li>
+        <li><strong>Built to be trusted.</strong> No LLM in the calculation path, test-gated pull requests, tiered verification, secret scanning and audited migrations.</li>
       </ul>
       <p><a class="btn primary" href="https://github.com/andreyques41/everna-platform">Read the case study</a> <a class="btn" href="https://everna.lat/en">everna.lat</a></p>
     </section>
 
-    <section id="ai" class="wrap">
-      <h2>AI-native engineering</h2>
-      <p>I work agent-first and treat verification as the foundation.</p>
-      <div class="grid">
-        <article><h3>Agent orchestration</h3><p>Specialist agents in parallel isolated worktrees, one pull request per change.</p></article>
-        <article><h3>Context engineering</h3><p>Versioned rules, a sourced knowledge base and one source of truth, so agents act on facts.</p></article>
-        <article><h3>Skills and tool design</h3><p>Reusable, packaged procedures for recurring engineering and data workflows.</p></article>
-        <article><h3>Guardrails</h3><p>Permission rules, protected branches, identity-based agent access, secret scanning, audit logs.</p></article>
-        <article><h3>Verification</h3><p>Golden cases, parity and property tests, end-to-end and visual regression; tests make the final call.</p></article>
-        <article><h3>Architecture judgment</h3><p>Knowing when deterministic logic is the right tool and when agents add leverage.</p></article>
-      </div>
-    </section>
-
     <section id="intel" class="wrap">
       <h2>Intel</h2>
-      <p>8 years in silicon validation and test, from test-program development to enterprise data platforms and AI-agent engineering.</p>
+      <p>8 years in server silicon validation. The pattern is the same: find the work that eats the most engineering time and build the system that removes it.</p>
       <ul class="points">
-        <li><strong>Enterprise data-analysis systems.</strong> Full-stack platforms (Python, FastAPI, React, Parquet/Polars/DuckDB) with durable crash-safe workers, scheduled runs, RBAC and GitOps publishing. Analyses that took weeks now take hours.</li>
-        <li><strong>AI agents for mechanical work.</strong> Agents that generate and validate test content, built with isolated workspaces, quality gates and validators; reusable agents and skills adopted by the team.</li>
-        <li><strong>Scalable foundations.</strong> Restructured the team's working information into a schema-validated source of truth, so AI tools work on it more efficiently and one engineer can scale from one server product to three in parallel, with more planned.</li>
+        <li><strong>Analyses that took weeks now take hours.</strong> Enterprise data-analysis platforms (Python, FastAPI, React, Parquet/Polars/DuckDB) with durable crash-safe workers, scheduled runs, RBAC and GitOps publishing.</li>
+        <li><strong>Agents take over the mechanical work.</strong> They generate and validate test content inside isolated workspaces, with quality gates and validators. The team has adopted the agents and skills.</li>
+        <li><strong>One engineer, three products.</strong> The team's information restructured into a schema-validated source of truth, so AI tools work on facts and ownership scaled from one server product to three in parallel.</li>
         <li><strong>Silicon domain.</strong> Production test-program modules for server products, Python DFT tooling and yield analyses.</li>
-        <li><strong>Leadership.</strong> Technical lead for a 7+ engineer development effort and the software and AI reference across a ~40-person organization. Tools are in use across an 18-person group and designed for wider adoption.</li>
+        <li><strong>Leadership.</strong> Technical lead and technical pillar for software and AI: prioritization, design reviews and mentoring.</li>
       </ul>
+    </section>
+
+    <section id="ai" class="wrap">
+      <h2>How I build with AI</h2>
+      <p>Agents do the volume; the system around them makes the result reliable.</p>
+      <div class="grid">
+        <article><h3>Multi-agent orchestration</h3><p>Agents for each area working in parallel, in isolated workspaces, one reviewed change at a time.</p></article>
+        <article><h3>Shared memory and context</h3><p>The same facts across the repository, database, documents and chat, so every agent starts informed.</p></article>
+        <article><h3>Connectors</h3><p>Agents plugged into the tools the business already uses, through MCP and APIs.</p></article>
+        <article><h3>Guardrails</h3><p>Permission rules, protected branches, identity-based access, secret scanning and audit logs.</p></article>
+        <article><h3>Verification</h3><p>Golden cases, parity and property tests, end-to-end and visual regression. Tests make the final call.</p></article>
+        <article><h3>Architecture judgment</h3><p>A deterministic engine where the numbers matter; agents where they add leverage.</p></article>
+      </div>
     </section>
 
     <section id="earlier" class="wrap">
       <h2>Earlier work</h2>
-      <p>In 2025 I completed Lyfter's professional full-stack engineering program, a two-year track that I finished in one year. It set the foundation for Everna: relational modeling in PostgreSQL, REST APIs with JWT auth (42 endpoints, 800+ tests), multi-agent workflows with CrewAI, and algorithms and data structures.</p>
+      <p>In 2025 I completed Lyfter's professional full-stack engineering program, a two-year track that I finished in one year. It laid the groundwork for Everna: relational modeling in PostgreSQL, REST APIs with JWT auth (42 endpoints, 800+ tests), multi-agent workflows with CrewAI, and algorithms and data structures.</p>
       <p class="muted">Code: <a href="https://github.com/andreyq-dev/multi-agent-web-system">multi-agent-web-system</a> &middot; <a href="https://github.com/andreyq-dev/pet-ecommerce-api">pet-ecommerce-api</a> &middot; <a href="https://github.com/andreyq-dev/savora">savora</a> &middot; <a href="https://github.com/andreyq-dev/software-engineering-lab">software-engineering-lab</a></p>
     </section>
 

@@ -36,6 +36,9 @@ section.wrap { padding-top: 56px; padding-bottom: 8px; }
 .logo { font-weight: 700; letter-spacing: .05em; }
 .nav nav a { margin-left: 18px; font-size: 15px; color: var(--muted); }
 .nav nav a:hover { color: var(--text); text-decoration: none; }
+.lang { font-size: 14px; font-weight: 600; color: var(--muted); border: 1px solid var(--border); border-radius: 6px; padding: 2px 8px; }
+.lang:hover { color: var(--text); text-decoration: none; border-color: var(--accent); }
+.nav nav { margin-left: auto; margin-right: 18px; }
 
 .hero { padding-top: 80px; padding-bottom: 24px; }
 .eyebrow { color: var(--accent); font-weight: 600; margin: 0 0 8px; }
