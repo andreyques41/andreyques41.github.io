@@ -57,6 +57,10 @@ h3 { font-size: 17px; margin: 0 0 6px; }
 .stats strong { display: block; font-size: 26px; }
 .stats span { color: var(--muted); font-size: 14px; }
 
+.shot { margin: 22px 0; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 10px; }
+.shot figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; }
+
 .points { padding-left: 20px; }
 .points li { margin-bottom: 10px; }
 
